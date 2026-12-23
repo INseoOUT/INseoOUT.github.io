@@ -1,0 +1,16 @@
+# 이 레포는 공개 레포다. 공개해도 되는 것만 커밋한다.
+
+# 로컬 환경
+.DS_Store
+.claude/settings.local.json
+
+# 로컬 스크래치 (PDF 렌더 캡처 등)
+tmp/
+
+# 개인 서류는 이 레포 밖에서 관리한다.
+# 실수로 폴더가 들어와도 올라가지 않도록 막아 둔다.
+career/
+
+# 예전 옵시디언 노트(Quartz)는 로컬에만 둔다.
+garden/
+garden-src/
